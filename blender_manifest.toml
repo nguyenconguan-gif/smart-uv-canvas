@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "smart_uv_canvas"
+version = "0.11.6"
+name = "Smart UV Canvas"
+tagline = "Canvas-first UV workflow, unwrap, align and density"
+maintainer = "NCU"
+type = "add-on"
+tags = ["UV"]
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
